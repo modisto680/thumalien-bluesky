@@ -1,0 +1,9 @@
+# Données Bluesky
+raw_bluesky_posts:
+  type: pandas.MemoryDataset
+
+cleaned_posts:
+  type: pandas.MemoryDataset
+
+fake_news_predictions:
+  type: pandas.MemoryDataset

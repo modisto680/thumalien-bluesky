@@ -1,0 +1,25 @@
+# Données
+data/
+token.json
+__pycache__/
+*.pkl
+*.h5
+*.bin
+
+# Environnements
+venv/
+env/
+conda/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

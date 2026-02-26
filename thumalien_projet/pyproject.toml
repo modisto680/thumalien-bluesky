@@ -1,0 +1,22 @@
+[tool.kedro]
+project_name = "Thumalien Fake News Detection"
+project_version = "0.1.0"
+project_tags = ["fake-news", "bluesky", "nlp"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel>=0.32.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thumalien"
+description = "Détection Fake News sur Bluesky"
+dependencies = [
+    "kedro",
+    "kedro-datasets",
+    "pandas",
+    "scikit-learn",
+    "spacy",
+    "transformers",
+    "streamlit",
+    "codecarbon"
+]
